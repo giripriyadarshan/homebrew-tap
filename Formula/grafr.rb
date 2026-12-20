@@ -1,25 +1,25 @@
 class Grafr < Formula
   desc "Single-binary CLI, per-worktree daemon, MCP server, and embedded visual studio for Grafr"
   homepage "https://giripriyadarshan.github.io/grafr/"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.0/grafr-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "dda7bac87ed0a5c61d3bf7ea2d8d6cf7defacb324fae139240e65066067692d9"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.1/grafr-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "477e4a6453c90fff6c3576d41bc57dabbdaa4c996f4510688825f62a5a400ae9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.0/grafr-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "bf006bc53c27f3208f439bae91916f10442825352b8b1256ea7ca571401739d9"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.1/grafr-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "6254af60309f757d6f83b73c6139b2c509b83186fdfce092ebe89c3fafd5097e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.0/grafr-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4d8ccf6fdcac7f3d8aa48ca4f57bab629abc4e4c9233deaa33abd8a802dd9d23"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.1/grafr-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c0ddd9799deb6dadb083622924067a378336152703f33bd888ab9a5809838ccd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.0/grafr-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2f4fb3156021f341e1f1f64893e76d0e0ecbadef8aad30fdfa94698bab95be9f"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.1/grafr-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "cd2bf666b467214e53cb4dbdaf19823fa4c9b714afd5b2ed9736c69f560626af"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
