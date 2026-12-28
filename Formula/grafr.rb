@@ -1,25 +1,25 @@
 class Grafr < Formula
   desc "Single-binary CLI, per-worktree daemon, MCP server, and embedded visual studio for Grafr"
-  homepage "https://giripriyadarshan.github.io/grafr/"
-  version "0.1.3"
+  homepage "https://grafr.giripriyadarshan.com/"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.3/grafr-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "f3b61dc8a6d5e20bc7ad6cb62858ce39b07c0eed24971972085cc6ee8ee52a89"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "52599e1cd039a8790de4854372cb4168f5b8c5c07dfe7af5e718d54adc643abe"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.3/grafr-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "49e3164f9fe3131c7aa99f827fc8384c6bb98fb930e957ac5ab2ff150804061d"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "70c6ff04d94e2d27cebce62851cb5b9bfcefd1c6584cd618e3a2f0405e17ce53"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.3/grafr-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e44b46f50a877cb0d067ac472e8174349b5050a214e82e42062b4600bdc88f6f"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4c95620129cfd05100593d03c1b40551d052d8257b759277fc9e979e84ce5229"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.3/grafr-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c1aa5588baadd6607616cc8dd6f894f7b1e6de5c5b57ba5807657f49ba616608"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ad18e566c96b684f7363d76c86f42eb6f51926e288d5b7564c91afd69c76dcda"
     end
   end
 
