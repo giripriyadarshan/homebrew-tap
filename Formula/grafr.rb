@@ -1,25 +1,25 @@
 class Grafr < Formula
   desc "Single-binary CLI, per-worktree daemon, MCP server, and embedded visual studio for Grafr"
   homepage "https://grafr.giripriyadarshan.com/"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "52599e1cd039a8790de4854372cb4168f5b8c5c07dfe7af5e718d54adc643abe"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.1/grafr-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "c29d1bd24c9de9f00536ceacafb3ee5c931cda5fedbca48f65dab31df29daaaa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "70c6ff04d94e2d27cebce62851cb5b9bfcefd1c6584cd618e3a2f0405e17ce53"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.1/grafr-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "85761cbe19d8d8b97c5f58ff42b13e4a072afde60b7b4693c0fe4a402061e319"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4c95620129cfd05100593d03c1b40551d052d8257b759277fc9e979e84ce5229"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.1/grafr-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b224e000cfada80f204a0ba3cc3740526f6ec724f1edb074cc58eb129678e96a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.0/grafr-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ad18e566c96b684f7363d76c86f42eb6f51926e288d5b7564c91afd69c76dcda"
+      url "https://github.com/giripriyadarshan/grafr/releases/download/v0.2.1/grafr-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "41bd10ce763e08cf4919da221a025f8f76d6cc68b5670d6a39f52ef1c277572f"
     end
   end
 
